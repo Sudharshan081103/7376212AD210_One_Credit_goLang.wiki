@@ -5,3 +5,6 @@ Welcome to my repository
 3) Added extension for go_lang
 4) Install postman
 ![image](https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/593d1eeb-0bb7-4e2e-acf3-5a5525a90102)
+
+5) Running Hello World
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/d883fdac-dda6-43d0-a96f-73d57d76359b">
