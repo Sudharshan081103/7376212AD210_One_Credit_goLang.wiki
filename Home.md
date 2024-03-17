@@ -27,3 +27,5 @@ Welcome to my repository
 11) Output in Browzer ( simple Task )
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/e41d1e01-7133-4d58-a574-2c120064962e">
 
+12) Create a Docker File
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/0cc5a234-7d82-4a97-af2a-eb62c9a8684d">
