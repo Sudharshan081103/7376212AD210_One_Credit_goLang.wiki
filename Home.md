@@ -21,6 +21,9 @@ Welcome to my repository
 9) Simple Task (practice) Output:
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/90d0a6f6-b3e8-45ff-b381-455bafbfc454">
 
-10) Out in postMan ( simple Task)
+10) Output in postMan ( simple Task )
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/3780eba0-d178-42b2-b570-94e8b855c04f">
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/482e89b5-8116-4004-a550-23795cfba7ab">
+11) Output in Browzer ( simple Task )
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/e41d1e01-7133-4d58-a574-2c120064962e">
+
