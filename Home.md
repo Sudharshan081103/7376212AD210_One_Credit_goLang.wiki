@@ -36,8 +36,6 @@ Welcome to my repository
 14) Docker Image
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/8b1a8f84-5fa9-45e0-9fcc-9c20bf4f323d">
 
-13) Less Image Size Docker File
+15) Less Image Size Docker File
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/18d1af66-f629-4eec-86b6-fdf887b17315">
 
-14) Docker hub
-<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/476e7a9b-fab5-479c-b0e6-d9112c18b7df">
