@@ -11,3 +11,16 @@ Welcome to my repository
 
 6) Created a go.mod and main.go
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/1182d07d-71db-411c-9ca2-fca6707d2854">
+
+7) Output :
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/1ea852a5-62dd-4c48-8225-aff6162f3134">
+
+8) Output in postMan
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/8bb482d8-5258-4cc8-b1b3-442b1d97de32">
+
+9) Simple Task (practice) Output:
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/90d0a6f6-b3e8-45ff-b381-455bafbfc454">
+
+10) Out in postMan ( simple Task)
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/3780eba0-d178-42b2-b570-94e8b855c04f">
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/482e89b5-8116-4004-a550-23795cfba7ab">
