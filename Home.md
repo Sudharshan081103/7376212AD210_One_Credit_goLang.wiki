@@ -29,3 +29,6 @@ Welcome to my repository
 
 12) Create a Docker File
 <img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/0cc5a234-7d82-4a97-af2a-eb62c9a8684d">
+
+13) Less Image Size Docker File
+<img width="960" alt="image" src="https://github.com/Sudharshan081103/7376212AD210_One_Credit_goLang/assets/159171780/18d1af66-f629-4eec-86b6-fdf887b17315">
